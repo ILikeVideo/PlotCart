@@ -2,9 +2,9 @@
 
 **一张商品图，四种带货视频拍法。** 今天上新要拍口播，明天想把买家常问的问题拍成短剧？在剧有货里可以先看脚本和分镜，改好台词、试拍第一镜，再决定要不要生成整条视频。
 
-**软件所有功能永久免费，持续更新，用爱发电。** 支持 Windows 64 位。模型服务使用你自己的阿里云百炼账号。
+**软件所有功能永久免费，持续更新，用爱发电。** 支持 Windows、macOS 和 Linux 桌面。模型服务使用你自己的阿里云百炼账号。
 
-[下载 Windows 最新版](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[直接下载或网盘下载](https://juyouhuo.pages.dev/download?lang=zh)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[图文教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
+[下载最新版](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[直接下载或网盘下载](https://juyouhuo.pages.dev/download?lang=zh)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[图文教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
 
 ## 先看样片，挑一种适合你的拍法
 
@@ -109,7 +109,16 @@
 <a id="start"></a>
 ## 安装与连接百炼
 
-1. 在 [Releases](https://github.com/ILikeVideo/PlotCart/releases/latest) 的 **Assets** 里下载名称以 `.exe` 结尾的 Windows x64 安装包，运行并选择磁盘与安装目录。已安装的用户先保存草稿、退出软件，再选择原目录覆盖安装。
+| 系统 | 在 Assets 中选择 | 安装方式 |
+| --- | --- | --- |
+| [Windows x64](https://juyouhuo.pages.dev/download?lang=zh&os=windows) | `win-x64.exe` | 双击安装，需要 Microsoft Edge WebView2。升级时先保存草稿并退出，选择原目录覆盖安装。 |
+| [Mac · Apple 芯片](https://juyouhuo.pages.dev/download?lang=zh&os=mac) | `darwin-arm64.dmg` | M 系列芯片。打开 DMG，把 PlotCart 拖入「应用程序」。 |
+| [Mac · Intel](https://juyouhuo.pages.dev/download?lang=zh&os=intel) | `darwin-x64.dmg` | 在「关于本机」确认处理器为 Intel，打开 DMG 后拖入「应用程序」。 |
+| [Linux x64](https://juyouhuo.pages.dev/download?lang=zh&os=linux) | `linux-amd64.deb` | 用 Debian / Ubuntu 桌面软件安装器打开，或在下载目录运行 `sudo apt install ./PlotCart-0.7.8-linux-amd64.deb`。 |
+
+Mac 版采用本地签名，未获 Apple 开发者 ID 签名和公证，首次打开可能被系统拦截。请核对发行页的 SHA-256 和来源。保存登录信息时，Mac 需要允许访问钥匙串，Linux 需要已解锁的系统密钥环。
+
+1. 从 [Releases](https://github.com/ILikeVideo/PlotCart/releases/latest) 的 **Assets** 选择上表中对应的安装包，安装后打开剧有货。
 2. 打开右上角「配置百炼」。新用户点击「注册/登录阿里云百炼」并完成实名认证。已登录的用户可以直接点击「授权连接百炼」，在浏览器确认授权后返回软件。
 3. 顶部显示「百炼已配置」后，选一个工作台开始。当前使用北京地域。生成时，所选素材和文案会发送给百炼，模型权限和用量结算以你自己的账号为准。
 
@@ -152,7 +161,7 @@
 
 ![更多菜单中的使用教程、费用中心、模型管理、存储设置和检查更新](images/more.jpg)
 
-本仓库提供 Windows 安装包、视频案例、界面截图和使用说明。运行需要 Microsoft Edge WebView2 运行时。
+本仓库提供三端安装包、视频案例、界面截图和使用说明。
 
 | [访问官网](https://juyouhuo.pages.dev/?lang=zh) | [加入微信交流群](https://cli.im/share/uYWjnqb) |
 | :---: | :---: |
