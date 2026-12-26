@@ -4,7 +4,7 @@
 
 **软件所有功能永久免费，持续更新，用爱发电。** 支持 Windows、macOS 和 Linux 桌面。模型服务使用你自己的阿里云百炼账号。
 
-[下载最新版](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[直接下载或网盘下载](https://juyouhuo.pages.dev/download?lang=zh)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[图文教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
+[下载最新版](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[直接下载或网盘下载](https://juyouhuo.pages.dev/download?lang=zh)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[使用教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
 
 ## 先看样片，挑一种适合你的拍法
 
@@ -22,10 +22,17 @@
 
 以上视频选自软件内置示例，用于展示拍摄风格。腕表和气泡饮为无声演示。商品外观、性能和台词请以实物为准。[示例素材许可说明](examples/NOTICE.txt)
 
-| 带货短剧 · 先看分镜，再试拍第一镜 | 广告复刻 · 换商品、换人物或换配音 |
+## 四个工作台的操作界面
+
+点击截图可在官网放大查看，点击下方文字可直接跳到对应操作步骤。
+
+| 商品广告 · 换上自己的商品图和口播 | 带货短剧 · 改好分镜，先试拍第一镜 |
 | :---: | :---: |
-| [![带货短剧工作台截图](images/drama.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-drama) | [![广告复刻工作台截图](images/reference.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-reference) |
-| [查看短剧操作步骤](#drama) | [查看复刻操作步骤](#reference) |
+| [![商品广告工作台截图](images/product.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-product) | [![带货短剧工作台截图](images/drama.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-drama) |
+| [从 16 套示例里选拍法](#product) | [逐镜调整场景、动作和台词](#drama) |
+| **双人剧场 · 把售前问题拍成一问一答** | **广告复刻 · 沿用原片节奏，换商品或配音** |
+| [![双人剧场工作台截图](images/duo-sample.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-duo-sample) | [![广告复刻工作台截图](images/reference.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-reference) |
+| [把买家的问题写进对白](#duo) | [同步对照原片和新版本](#reference) |
 
 <details>
 <summary>展开查看商品广告的示例选择界面</summary>
