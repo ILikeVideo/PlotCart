@@ -4,9 +4,35 @@
 
 **软件所有功能永久免费，持续更新，用爱发电。** 支持 Windows 64 位。模型服务使用你自己的阿里云百炼账号。
 
-[下载 Windows 安装包](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[图文教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
+[下载 Windows 最新版](https://github.com/ILikeVideo/PlotCart/releases/latest)　·　[直接下载或网盘下载](https://juyouhuo.pages.dev/download?lang=zh)　·　[官网](https://juyouhuo.pages.dev/?lang=zh)　·　[图文教程](https://juyouhuo.pages.dev/guide/bailian?lang=zh)　·　[微信交流群](https://cli.im/share/uYWjnqb)　·　[反馈问题](https://github.com/ILikeVideo/PlotCart/issues)
+
+## 先看样片，挑一种适合你的拍法
+
+点动态预览播放 **8 秒完整样片**。想看商品质感，可以从腕表特写和香水开箱开始。想看怎么让人物带出卖点，先看吸尘器口播和双人对话。
+
+| 香水开箱 · 从开盒拍到瓶身 | 吸尘器口播 · 让卖点出现在厨房里 | 双人剧场 · 随行杯引出一问一答 |
+| :---: | :---: | :---: |
+| [![香水开箱视频预览](examples/unbox.webp)](https://juyouhuo.pages.dev/?lang=zh#case-unbox) | [![吸尘器口播视频预览](examples/vacuum.webp)](https://juyouhuo.pages.dev/?lang=zh#case-vacuum) | [![双人剧场视频预览](examples/conversation.webp)](https://juyouhuo.pages.dev/?lang=zh#case-conversation) |
+| [▶ 看完整开箱](https://juyouhuo.pages.dev/?lang=zh#case-unbox) · [MP4](examples/unbox.mp4) | [▶ 看口播](https://juyouhuo.pages.dev/?lang=zh#case-vacuum) · [MP4](examples/vacuum.mp4) | [▶ 看双人对话](https://juyouhuo.pages.dev/?lang=zh#case-conversation) · [MP4](examples/conversation.mp4) |
+
+| 腕表特写 · 用光线拍出金属质感 | 白鞋试穿 · 展示穿上脚的过程 | 气泡饮慢镜 · 把水花留在开头 |
+| :---: | :---: | :---: |
+| [![腕表特写视频预览](examples/watch.webp)](https://juyouhuo.pages.dev/?lang=zh#case-watch) | [![白鞋试穿视频预览](examples/tryon.webp)](https://juyouhuo.pages.dev/?lang=zh#case-tryon) | [![气泡饮慢镜视频预览](examples/sparkling.webp)](https://juyouhuo.pages.dev/?lang=zh#case-sparkling) |
+| [▶ 看腕表特写](https://juyouhuo.pages.dev/?lang=zh#case-watch) · [MP4](examples/watch.mp4) | [▶ 看试穿](https://juyouhuo.pages.dev/?lang=zh#case-tryon) · [MP4](examples/tryon.mp4) | [▶ 看慢镜](https://juyouhuo.pages.dev/?lang=zh#case-sparkling) · [MP4](examples/sparkling.mp4) |
+
+以上视频选自软件内置示例，用于展示拍摄风格。腕表和气泡饮为无声演示。商品外观、性能和台词请以实物为准。[示例素材许可说明](examples/NOTICE.txt)
+
+| 带货短剧 · 先看分镜，再试拍第一镜 | 广告复刻 · 换商品、换人物或换配音 |
+| :---: | :---: |
+| [![带货短剧工作台截图](images/drama.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-drama) | [![广告复刻工作台截图](images/reference.jpg)](https://juyouhuo.pages.dev/?lang=zh#case-reference) |
+| [查看短剧操作步骤](#drama) | [查看复刻操作步骤](#reference) |
+
+<details>
+<summary>展开查看商品广告的示例选择界面</summary>
 
 ![剧有货商品广告工作台，中间预览视频，下方挑选示例](images/templates.jpg)
+
+</details>
 
 ## 今天这条视频怎么拍
 
@@ -126,7 +152,7 @@
 
 ![更多菜单中的使用教程、费用中心、模型管理、存储设置和检查更新](images/more.jpg)
 
-本仓库只提供 Windows 安装包、使用说明与配图。运行需要 Microsoft Edge WebView2 运行时。
+本仓库提供 Windows 安装包、视频案例、界面截图和使用说明。运行需要 Microsoft Edge WebView2 运行时。
 
 | [访问官网](https://juyouhuo.pages.dev/?lang=zh) | [加入微信交流群](https://cli.im/share/uYWjnqb) |
 | :---: | :---: |
