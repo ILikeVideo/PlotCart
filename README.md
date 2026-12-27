@@ -121,13 +121,13 @@
 | [Windows x64](https://juyouhuo.pages.dev/download?lang=zh&os=windows) | `win-x64.exe` | 双击安装，需要 Microsoft Edge WebView2。升级时先保存草稿并退出，选择原目录覆盖安装。 |
 | [Mac · Apple 芯片](https://juyouhuo.pages.dev/download?lang=zh&os=mac) | `darwin-arm64.dmg` | M 系列芯片。打开 DMG，把 PlotCart 拖入「应用程序」。 |
 | [Mac · Intel](https://juyouhuo.pages.dev/download?lang=zh&os=intel) | `darwin-x64.dmg` | 在「关于本机」确认处理器为 Intel，打开 DMG 后拖入「应用程序」。 |
-| [Linux x64](https://juyouhuo.pages.dev/download?lang=zh&os=linux) | `linux-amd64.deb` | 用 Debian / Ubuntu 桌面软件安装器打开，或在下载目录运行 `sudo apt install ./PlotCart-0.7.8-linux-amd64.deb`。 |
+| [Linux x64](https://juyouhuo.pages.dev/download?lang=zh&os=linux) | `linux-amd64.deb` | 用 Debian / Ubuntu 桌面软件安装器打开，或在下载目录运行 `sudo apt install ./PlotCart-0.7.9-linux-amd64.deb`。 |
 
 Mac 版采用本地签名，未获 Apple 开发者 ID 签名和公证，首次打开可能被系统拦截。请核对发行页的 SHA-256 和来源。保存登录信息时，Mac 需要允许访问钥匙串，Linux 需要已解锁的系统密钥环。
 
 1. 从 [Releases](https://github.com/ILikeVideo/PlotCart/releases/latest) 的 **Assets** 选择上表中对应的安装包，安装后打开剧有货。
-2. 打开右上角「配置百炼」。新用户点击「注册/登录阿里云百炼」并完成实名认证。已登录的用户可以直接点击「授权连接百炼」，在浏览器确认授权后返回软件。
-3. 顶部显示「百炼已配置」后，选一个工作台开始。当前使用北京地域。生成时，所选素材和文案会发送给百炼，模型权限和用量结算以你自己的账号为准。
+2. 在右上角确认账号所属站点。国内版使用北京地域，国际版使用新加坡地域。打开「配置百炼」，点击「注册/登录阿里云百炼」，按站点要求完成验证。已登录可直接点击「授权连接百炼」，在浏览器确认后返回软件。
+3. 顶部显示「百炼已配置」后，选一个工作台开始。两个站点需分别授权。生成时，所选素材和文案会发送至当前站点的百炼，模型权限和用量结算以自己的账号为准。
 
 ![连接阿里云百炼，两步完成登录与授权](images/connect.jpg)
 
@@ -163,7 +163,7 @@ Mac 版采用本地签名，未获 Apple 开发者 ID 签名和公证，首次�
 | 第一次使用 | 「更多 → 使用教程」查看图文步骤，或用「新手引导」熟悉主要按钮。 |
 | 需要升级 | 「更多 → 检查更新」查看版本。发现新版本时可打开下载页。 |
 | 免费额度用完或模型配额不足 | 从「百炼费用中心」核对额度和有效期。若提示请求过于频繁，先稍等并减少并行任务。 |
-| 模型尚未开通 | 「模型开通管理」检查北京地域的模型状态。重新登录不能代替开通。 |
+| 模型尚未开通 | 打开「模型开通管理」，检查所选站点对应地域的模型状态。 |
 | 想反馈问题 | 从「更多 → GitHub」进入公开仓库。反馈时只附脱敏后的错误类别和操作步骤，不要公开密钥、原始素材或个人信息。 |
 
 ![更多菜单中的使用教程、费用中心、模型管理、存储设置和检查更新](images/more.jpg)
